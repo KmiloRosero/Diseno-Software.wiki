@@ -1,4 +1,4 @@
-Soft-Camilo-Rosero- wiki!
+Gestión de pedidos en una cafetería universitaria digital
 # Actividad 1
 <img width="1013" height="893" alt="image" src="https://github.com/user-attachments/assets/69d7da7c-d3a9-4908-8426-8aa31f970ead" />
 
