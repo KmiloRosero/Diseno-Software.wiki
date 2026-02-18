@@ -11,7 +11,7 @@ Soft-Camilo-Rosero- wiki!
 
 # Actividad 4 
 
-## — Aplicación de Principios de Diseño de Software**
+## — Aplicación de Principios de Diseño de Software
 **Sistema: Gestión de Pedidos en una Cafetería Universitaria Digital**
 
 ### **Flexibilidad del diseño**
