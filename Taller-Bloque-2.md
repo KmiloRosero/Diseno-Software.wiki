@@ -10,6 +10,7 @@ Soft-Camilo-Rosero- wiki!
 <img width="1150" height="233" alt="image" src="https://github.com/user-attachments/assets/504c78d3-2694-4f91-ae4e-ba71517deaa5" />
 
 # Actividad 4 
+
 ## — Aplicación de Principios de Diseño de Software**
 **Sistema: Gestión de Pedidos en una Cafetería Universitaria Digital**
 
