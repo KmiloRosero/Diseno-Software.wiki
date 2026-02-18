@@ -3,7 +3,8 @@ Soft-Camilo-Rosero- wiki!
 <img width="1013" height="893" alt="image" src="https://github.com/user-attachments/assets/69d7da7c-d3a9-4908-8426-8aa31f970ead" />
 
 # Actividad 2
-<img width="823" height="249" alt="image" src="https://github.com/user-attachments/assets/b0a53911-da7b-41bd-a307-88c0bde443fb" />
+<img width="1455" height="188" alt="image" src="https://github.com/user-attachments/assets/0ee12b32-e656-4ef6-be4e-4b6693832d04" />
+
 
 # Avtividad 3
 <img width="1496" height="242" alt="image" src="https://github.com/user-attachments/assets/705f9fc5-8438-4ec5-b61f-ec28654fd6aa" />
